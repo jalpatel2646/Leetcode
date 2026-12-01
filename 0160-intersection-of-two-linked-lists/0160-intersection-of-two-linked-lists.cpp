@@ -8,7 +8,7 @@
  */
 class Solution {
 public:
-    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
+    ListNode* getIntersectionNode(ListNode* headA, ListNode* headB) {
         ListNode* lista = headA;
         ListNode* listb = headB;
         while(lista != listb){
@@ -17,4 +17,5 @@ public:
         }
         return lista;
      }
+
 };
