@@ -313,6 +313,7 @@
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/jalpatel2646/Leetcode/tree/master/0143-reorder-list) |
+| [0145-binary-tree-postorder-traversal](https://github.com/jalpatel2646/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/jalpatel2646/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/jalpatel2646/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0946-validate-stack-sequences](https://github.com/jalpatel2646/Leetcode/tree/master/0946-validate-stack-sequences) |
@@ -365,6 +366,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/jalpatel2646/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/jalpatel2646/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -374,6 +376,7 @@
 ## Tree
 |  |
 | ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/jalpatel2646/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jalpatel2646/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Binary Search Tree
 |  |
@@ -382,6 +385,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/jalpatel2646/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jalpatel2646/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
